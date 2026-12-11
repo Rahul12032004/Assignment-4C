@@ -256,8 +256,8 @@
   .right-4 {
     right: calc(var(--spacing) * 4);
   }
-  .-left-\[33px\] {
-    left: calc(33px * -1);
+  .-left-8\.25 {
+    left: calc(var(--spacing) * -8.25);
   }
   .z-40 {
     z-index: 40;
@@ -393,6 +393,9 @@
   }
   .justify-between {
     justify-content: space-between;
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
   }
   .gap-3 {
     gap: calc(var(--spacing) * 3);
@@ -816,8 +819,8 @@
     }
   }
   @media (width >= 40rem) {
-    .sm\:-left-\[41px\] {
-      left: calc(41px * -1);
+    .sm\:-left-10\.25 {
+      left: calc(var(--spacing) * -10.25);
     }
     .sm\:size-48 {
       width: calc(var(--spacing) * 48);
