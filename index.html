@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -9,9 +10,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
 
-  <body
-    class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased"
-  >
+  <body class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased">
     <a
       href="#main-content"
       class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-4"
@@ -24,31 +23,30 @@
       class="sticky top-0 z-40 border-b border-slate-200 bg-white"
       aria-label="Main navigation"
     >
-      <div
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
-      >
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5">
         <a href="index.html" class="flex items-center gap-3 font-bold">
-          <span class="rounded-xl bg-teal-700 px-3 py-2 text-white"> RK </span>
+          <span class="rounded-xl bg-teal-700 px-3 py-2 text-white">
+            RK
+          </span>
           Rahul Kumar
         </a>
 
-        <ul
-          class="flex flex-wrap items-center gap-5 text-sm font-semibold sm:gap-8"
-        >
+        <ul class="flex flex-wrap items-center gap-5 text-sm font-semibold sm:gap-8">
           <li>
-            <a
-              href="index.html"
-              aria-current="page"
-              class="text-teal-700 underline underline-offset-4"
-            >
+            <a href="index.html" aria-current="page"
+              class="text-teal-700 underline underline-offset-4">
               Home
             </a>
           </li>
           <li>
-            <a href="resume.html" class="hover:text-teal-700"> Resume </a>
+            <a href="resume.html" class="hover:text-teal-700">
+              Resume
+            </a>
           </li>
           <li>
-            <a href="projects.html" class="hover:text-teal-700"> Projects </a>
+            <a href="projects.html" class="hover:text-teal-700">
+              Projects
+            </a>
           </li>
           <li>
             <button
@@ -107,9 +105,57 @@
     </article>
 
     <!-- Introduction -->
-    <header>
-      <h1>Rahul Kumar</h1>
-      <h2>Communication Design Student & Aspiring Web Developer</h2>
+    <header class="overflow-hidden bg-slate-950 text-white">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-24">
+        <div>
+          <p class="mb-5 inline-block rounded-full border border-teal-400/40 bg-teal-400/10 px-4 py-2 text-sm font-medium text-teal-300">
+            Design · Development · Creativity
+          </p>
+
+          <p class="mb-3 text-lg text-slate-300">Hello, I'm</p>
+
+          <h1 class="mb-5 text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
+            Rahul <span class="text-teal-400">Kumar.</span>
+          </h1>
+
+          <h2 class="mb-6 text-xl font-medium leading-relaxed text-slate-200 sm:text-2xl">
+            Communication Design Student & Aspiring Web Developer
+          </h2>
+
+          <p class="max-w-xl leading-relaxed text-slate-300">
+            I combine creative design and web development to build simple,
+            accessible, and user-friendly digital experiences.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="projects.html"
+              class="rounded-xl bg-teal-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-teal-300">
+              Explore my work
+            </a>
+            <a href="resume.html"
+              class="rounded-xl border border-slate-500 px-6 py-3 font-semibold transition hover:border-white hover:bg-white/10">
+              View resume
+            </a>
+          </div>
+        </div>
+
+        <figure class="mx-auto w-full max-w-sm rounded-3xl border border-slate-700 bg-slate-800 p-4 shadow-xl">
+          <img
+            src="images/Rahul1.jpg"
+            alt="Portrait of Rahul Kumar"
+            class="aspect-4/5 w-full rounded-2xl object-cover"
+          />
+          <figcaption class="px-2 pt-5">
+            <p class="text-lg font-bold">Rahul Kumar</p>
+            <p class="mt-1 text-sm text-teal-300">
+              Communication Design Student
+            </p>
+            <p class="mt-2 text-sm text-slate-300">
+              Courtenay, British Columbia
+            </p>
+          </figcaption>
+        </figure>
+      </div>
     </header>
 
     <!-- About me -->
