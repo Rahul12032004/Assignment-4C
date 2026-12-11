@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
   <head>
@@ -8,7 +7,9 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
 
-  <body class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased">
+  <body
+    class="flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased"
+  >
     <a
       href="#main-content"
       class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-4"
@@ -21,30 +22,31 @@
       class="sticky top-0 z-40 border-b border-slate-200 bg-white"
       aria-label="Main navigation"
     >
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5">
+      <div
+        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-5"
+      >
         <a href="index.html" class="flex items-center gap-3 font-bold">
-          <span class="rounded-xl bg-teal-700 px-3 py-2 text-white">
-            RK
-          </span>
+          <span class="rounded-xl bg-teal-700 px-3 py-2 text-white"> RK </span>
           Rahul Kumar
         </a>
 
-        <ul class="flex flex-wrap items-center gap-5 text-sm font-semibold sm:gap-8">
+        <ul
+          class="flex flex-wrap items-center gap-5 text-sm font-semibold sm:gap-8"
+        >
           <li>
-            <a href="index.html" class="hover:text-teal-700">
-              Home
-            </a>
+            <a href="index.html" class="hover:text-teal-700"> Home </a>
           </li>
           <li>
-            <a href="resume.html" aria-current="page"
-              class="text-teal-700 underline underline-offset-4">
+            <a
+              href="resume.html"
+              aria-current="page"
+              class="text-teal-700 underline underline-offset-4"
+            >
               Resume
             </a>
           </li>
           <li>
-            <a href="projects.html" class="hover:text-teal-700">
-              Projects
-            </a>
+            <a href="projects.html" class="hover:text-teal-700"> Projects </a>
           </li>
           <li>
             <button
@@ -60,58 +62,57 @@
     </nav>
 
     <!-- Contact popover -->
-    <article
-      id="contact-popover"
-      popover="auto"
-      aria-labelledby="contact-title"
-      class="fixed inset-0 m-auto w-11/12 max-w-md rounded-3xl border border-slate-200 bg-white p-8 text-slate-900 shadow-2xl backdrop:bg-slate-950/70"
-    >
-      <button
-        type="button"
-        class="absolute right-4 top-4 rounded-full bg-slate-100 px-3 py-1 text-2xl hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-teal-700"
-        popovertarget="contact-popover"
-        popovertargetaction="hide"
-        aria-label="Close contact information"
-      >
-        &times;
-      </button>
+    <article id="contact-popover" popover="auto">
+      <div class="contact-card">
+        <button
+          type="button"
+          class="close-btn"
+          popovertarget="contact-popover"
+          popovertargetaction="hide"
+          aria-label="Close contact information"
+        >
+          &times;
+        </button>
 
-      <div class="text-center">
         <img
           src="images/Rahul1.jpg"
           alt="Portrait of Rahul Kumar"
-          class="mx-auto mb-5 size-24 rounded-full object-cover ring-4 ring-teal-100"
+          class="contact-photo"
         />
 
-        <h2 id="contact-title" class="text-2xl font-extrabold">
-          Let's connect
-        </h2>
+        <div class="contact-info">
+          <h2>Rahul Kumar</h2>
 
-        <p class="mt-2 font-semibold text-teal-700">Rahul Kumar</p>
+          <p class="contact-bio">
+            I am a Communication Design student at North Island College with a
+            passion for web development, UI/UX design, and creative digital
+            experiences.
+          </p>
 
-        <p class="my-5 leading-relaxed text-slate-600">
-          Interested in design, web development, or creative collaboration?
-          Feel free to get in touch.
-        </p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:rahul.design@example.com">
+              rahul.design@example.com
+            </a>
+          </p>
 
-        <a
-          href="mailto:rjaat7513@gmail.com"
-          class="block break-all rounded-xl bg-teal-700 px-5 py-3 font-semibold text-white transition hover:bg-teal-800"
-        >
-          rjaat7513@gmail.com
-        </a>
-
-        <p class="mt-5 text-sm text-slate-500">
-          Courtenay, British Columbia, Canada
-        </p>
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+12505550123"> (250) 555-0123 </a>
+          </p>
+        </div>
       </div>
     </article>
 
     <!-- Introduction -->
     <header class="bg-slate-950 text-white">
-      <div class="mx-auto flex max-w-6xl flex-col items-start gap-8 px-6 py-16 md:flex-row md:items-center md:justify-between md:py-20">
+      <div
+        class="mx-auto flex max-w-6xl flex-col items-start gap-8 px-6 py-16 md:flex-row md:items-center md:justify-between md:py-20"
+      >
         <div>
-          <p class="mb-4 text-sm font-bold uppercase tracking-widest text-teal-400">
+          <p
+            class="mb-4 text-sm font-bold uppercase tracking-widest text-teal-400"
+          >
             My professional journey
           </p>
 
@@ -119,7 +120,9 @@
             Rahul <span class="text-teal-400">Kumar.</span>
           </h1>
 
-          <h2 class="max-w-xl text-xl leading-relaxed text-slate-300 sm:text-2xl">
+          <h2
+            class="max-w-xl text-xl leading-relaxed text-slate-300 sm:text-2xl"
+          >
             Communication Design Student & Aspiring Web Developer
           </h2>
 
@@ -127,8 +130,10 @@
             Courtenay, British Columbia, Canada
           </p>
 
-          <a href="mailto:rjaat7513@gmail.com"
-            class="mt-6 inline-block rounded-xl bg-teal-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-teal-300">
+          <a
+            href="mailto:rjaat7513@gmail.com"
+            class="mt-6 inline-block rounded-xl bg-teal-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-teal-300"
+          >
             Get in touch
           </a>
         </div>
@@ -141,16 +146,25 @@
       </div>
     </header>
 
-    <main id="main-content" class="mx-auto w-full max-w-6xl flex-1 px-6 py-12 md:py-16">
+    <main
+      id="main-content"
+      class="mx-auto w-full max-w-6xl flex-1 px-6 py-12 md:py-16"
+    >
       <!-- Profile -->
-      <section class="mb-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8"
-        aria-labelledby="profile-title">
-
-        <p class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700">
+      <section
+        class="mb-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8"
+        aria-labelledby="profile-title"
+      >
+        <p
+          class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700"
+        >
           01 / About me
         </p>
 
-        <h2 id="profile-title" class="mb-5 text-3xl font-extrabold tracking-tight">
+        <h2
+          id="profile-title"
+          class="mb-5 text-3xl font-extrabold tracking-tight"
+        >
           Professional profile
         </h2>
 
@@ -162,116 +176,77 @@
           Figma through my studies and personal projects.
         </p>
 
-        <a href="projects.html"
-          class="mt-5 inline-block font-semibold text-teal-700 hover:underline">
+        <a
+          href="projects.html"
+          class="mt-5 inline-block font-semibold text-teal-700 hover:underline"
+        >
           Explore my projects &rarr;
         </a>
       </section>
 
-      <!-- Projects -->
-      <!--
-      <h2>Projects</h2>
-      <section>
-        <img
-          src="images/project-decoded-youtube-500px.png"
-          srcset="images/project-decoded-youtube-1000px.png 2x"
-          alt="Web development project"
-        />
-        <h3>Web Development Portfolio</h3>
-        <p>
-          A web development project focused on HTML and CSS. I used this project
-          to practice creating a clean layout, organizing content, and building
-          a simple responsive website.
-        </p>
-      </section>
-
-      <section>
-        <img
-          src="images/project-courses-500px.png"
-          srcset="images/project-courses-1000px.png 2x"
-          alt="Web design and development courses project"
-        />
-        <h3>Web Design Course Project</h3>
-        <p>
-          A website project created to practice web design and front-end
-          development. The project helped me improve my understanding of HTML,
-          CSS, page structure, and visual presentation.
-        </p>
-      </section>
-
-      <section>
-        <img
-          src="images/project-troy-podcast-500px.png"
-          srcset="images/project-troy-podcast-1000px.png 2x"
-          alt="Podcast website project"
-        />
-        <h3>Podcast Website Design</h3>
-        <p>
-          A website design project focused on presenting information in a clear
-          and organized way. I used it to practice page structure, images,
-          links, and creating an easy-to-use website layout.
-        </p>
-      </section>
-
-      <section>
-        <img
-          src="images/project-the-wire-ipsum-500px.png"
-          srcset="images/project-the-wire-ipsum-1000px.png 2x"
-          alt="Interactive web project"
-        />
-        <h3>Interactive Web Project</h3>
-        <p>
-          A small interactive web project created to practice front-end
-          development. It helped me understand how content, layout, and basic
-          web functionality can work together in a website.
-        </p>
-      </section>
-      -->
-
       <!-- Work experience -->
       <section class="mb-12" aria-labelledby="experience-title">
-        <p class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700">
+        <p
+          class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700"
+        >
           02 / Career journey
         </p>
 
-        <h2 id="experience-title" class="mb-8 text-3xl font-extrabold tracking-tight">
+        <h2
+          id="experience-title"
+          class="mb-8 text-3xl font-extrabold tracking-tight"
+        >
           Work Experience
         </h2>
 
         <ol class="space-y-6 border-l-2 border-teal-200 pl-6 sm:pl-8">
-          <li class="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <span aria-hidden="true"
-              class="absolute -left-8.25 top-8 size-4 rounded-full bg-teal-700 ring-4 ring-slate-50 sm:-left-10.25"></span>
+          <li
+            class="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+          >
+            <span
+              aria-hidden="true"
+              class="absolute -left-8.25 top-8 size-4 rounded-full bg-teal-700 ring-4 ring-slate-50 sm:-left-10.25"
+            ></span>
 
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h3 class="text-xl font-bold">Customer Service Manager</h3>
                 <p class="mt-1 font-semibold text-teal-700">Walmart Canada</p>
               </div>
-              <p class="rounded-full bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-800">
+              <p
+                class="rounded-full bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-800"
+              >
                 2025 - Present
               </p>
             </div>
 
             <p class="mt-4 leading-relaxed text-slate-600">
               Managing customer service operations and supporting daily store
-              activities. I have experience working on the sales floor and outside
-              the store, and supporting general merchandise operations. I also work
-              with associates to provide good customer service and support daily
-              store operations.
+              activities. I have experience working on the sales floor and
+              outside the store, and supporting general merchandise operations.
+              I also work with associates to provide good customer service and
+              support daily store operations.
             </p>
           </li>
 
-          <li class="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <span aria-hidden="true"
-              class="absolute -left-8.25 top-8 size-4 rounded-full bg-teal-700 ring-4 ring-slate-50 sm:-left-10.25"></span>
+          <li
+            class="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+          >
+            <span
+              aria-hidden="true"
+              class="absolute -left-8.25 top-8 size-4 rounded-full bg-teal-700 ring-4 ring-slate-50 sm:-left-10.25"
+            ></span>
 
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h3 class="text-xl font-bold">Cashier</h3>
-                <p class="mt-1 font-semibold text-teal-700">Reliance Smart, Kaithal, India</p>
+                <p class="mt-1 font-semibold text-teal-700">
+                  Reliance Smart, Kaithal, India
+                </p>
               </div>
-              <p class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">
+              <p
+                class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700"
+              >
                 2025
               </p>
             </div>
@@ -283,24 +258,34 @@
             </p>
           </li>
 
-          <li class="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <span aria-hidden="true"
-              class="absolute -left-8.25 top-8 size-4 rounded-full bg-teal-700 ring-4 ring-slate-50 sm:-left-10.25"></span>
+          <li
+            class="relative rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+          >
+            <span
+              aria-hidden="true"
+              class="absolute -left-8.25 top-8 size-4 rounded-full bg-teal-700 ring-4 ring-slate-50 sm:-left-10.25"
+            ></span>
 
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
-                <h3 class="text-xl font-bold">Office Administrative Executive</h3>
-                <p class="mt-1 font-semibold text-teal-700">Private Business, India</p>
+                <h3 class="text-xl font-bold">
+                  Office Administrative Executive
+                </h3>
+                <p class="mt-1 font-semibold text-teal-700">
+                  Private Business, India
+                </p>
               </div>
-              <p class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">
+              <p
+                class="rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700"
+              >
                 2023 - 2024
               </p>
             </div>
 
             <p class="mt-4 leading-relaxed text-slate-600">
-              Supported daily office operations, organized documents, communicated
-              with customers, and completed basic administrative tasks using
-              computer applications.
+              Supported daily office operations, organized documents,
+              communicated with customers, and completed basic administrative
+              tasks using computer applications.
             </p>
           </li>
         </ol>
@@ -308,17 +293,26 @@
 
       <!-- Education -->
       <section class="mb-12" aria-labelledby="education-title">
-        <p class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700">
+        <p
+          class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700"
+        >
           03 / Academic journey
         </p>
 
-        <h2 id="education-title" class="mb-8 text-3xl font-extrabold tracking-tight">
+        <h2
+          id="education-title"
+          class="mb-8 text-3xl font-extrabold tracking-tight"
+        >
           Education
         </h2>
 
         <div class="grid gap-6 md:grid-cols-2">
-          <article class="rounded-2xl border border-slate-200 border-t-4 border-t-teal-700 bg-white p-7 shadow-sm">
-            <p class="mb-5 inline-block rounded-full bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-800">
+          <article
+            class="rounded-2xl border border-slate-200 border-t-4 border-t-teal-700 bg-white p-7 shadow-sm"
+          >
+            <p
+              class="mb-5 inline-block rounded-full bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-800"
+            >
               2025 - Present
             </p>
 
@@ -338,8 +332,12 @@
             </p>
           </article>
 
-          <article class="rounded-2xl border border-slate-200 border-t-4 border-t-teal-700 bg-white p-7 shadow-sm">
-            <p class="mb-5 inline-block rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700">
+          <article
+            class="rounded-2xl border border-slate-200 border-t-4 border-t-teal-700 bg-white p-7 shadow-sm"
+          >
+            <p
+              class="mb-5 inline-block rounded-full bg-slate-100 px-4 py-2 text-sm font-semibold text-slate-700"
+            >
               2022
             </p>
 
@@ -361,11 +359,16 @@
 
       <!-- Skills -->
       <section aria-labelledby="skills-title">
-        <p class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700">
+        <p
+          class="mb-3 text-sm font-bold uppercase tracking-widest text-teal-700"
+        >
           04 / My capabilities
         </p>
 
-        <h2 id="skills-title" class="mb-8 text-3xl font-extrabold tracking-tight">
+        <h2
+          id="skills-title"
+          class="mb-8 text-3xl font-extrabold tracking-tight"
+        >
           Skills &amp; Tools
         </h2>
 
@@ -380,7 +383,9 @@
               <li class="rounded-lg bg-slate-800 px-3 py-2">Tailwind CSS</li>
               <li class="rounded-lg bg-slate-800 px-3 py-2">PHP</li>
               <li class="rounded-lg bg-slate-800 px-3 py-2">WordPress</li>
-              <li class="rounded-lg bg-slate-800 px-3 py-2">Git &amp; GitHub</li>
+              <li class="rounded-lg bg-slate-800 px-3 py-2">
+                Git &amp; GitHub
+              </li>
             </ul>
           </article>
 
@@ -398,12 +403,16 @@
           </article>
 
           <article class="rounded-2xl bg-slate-900 p-7 text-white shadow-sm">
-            <h3 class="mb-5 text-xl font-bold text-teal-400">Professional Skills</h3>
+            <h3 class="mb-5 text-xl font-bold text-teal-400">
+              Professional Skills
+            </h3>
 
             <ul class="flex flex-wrap gap-2 text-sm">
               <li class="rounded-lg bg-slate-800 px-3 py-2">Communication</li>
               <li class="rounded-lg bg-slate-800 px-3 py-2">Teamwork</li>
-              <li class="rounded-lg bg-slate-800 px-3 py-2">Customer Service</li>
+              <li class="rounded-lg bg-slate-800 px-3 py-2">
+                Customer Service
+              </li>
               <li class="rounded-lg bg-slate-800 px-3 py-2">Problem Solving</li>
               <li class="rounded-lg bg-slate-800 px-3 py-2">Time Management</li>
             </ul>
@@ -413,44 +422,11 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-950 text-slate-300">
-      <div class="mx-auto max-w-6xl px-6 py-12">
-        <div class="grid gap-8 sm:grid-cols-2 md:grid-cols-3">
-          <div>
-            <a href="index.html" class="inline-flex items-center gap-3 font-bold text-white">
-              <span class="rounded-xl bg-teal-400 px-3 py-2 text-slate-950">RK</span>
-              Rahul Kumar
-            </a>
-            <p class="mt-4 max-w-xs text-sm leading-relaxed">
-              Communication Design student exploring the intersection
-              of creativity and technology.
-            </p>
-          </div>
-
-          <nav aria-label="Footer navigation">
-            <h2 class="mb-4 font-bold text-white">Explore</h2>
-            <ul class="space-y-3 text-sm">
-              <li><a href="index.html" class="hover:text-teal-300 hover:underline">Home</a></li>
-              <li><a href="resume.html" class="hover:text-teal-300 hover:underline">Resume</a></li>
-              <li><a href="projects.html" class="hover:text-teal-300 hover:underline">Projects</a></li>
-            </ul>
-          </nav>
-
-          <div>
-            <h2 class="mb-4 font-bold text-white">Get in touch</h2>
-            <a href="mailto:rjaat7513@gmail.com"
-              class="break-all text-sm text-teal-300 hover:underline">
-              rjaat7513@gmail.com
-            </a>
-            <p class="mt-3 text-sm">Courtenay, British Columbia</p>
-          </div>
-        </div>
-
-        <div class="mt-10 flex flex-col gap-3 border-t border-slate-800 pt-6 text-sm sm:flex-row sm:justify-between">
-          <p>&copy; 2026 Rahul Kumar. All rights reserved.</p>
-          <p>Built with Tailwind CSS.</p>
-        </div>
-      </div>
+    <footer>
+      <p>
+        © 2026 by Rahul Kumar |
+        <a href="mailto:rjaat7513@gmail.com"> rjaat7513@gmail.com </a>
+      </p>
     </footer>
   </body>
 </html>
