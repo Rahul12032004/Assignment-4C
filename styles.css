@@ -459,6 +459,10 @@
     border-top-style: var(--tw-border-style);
     border-top-width: 1px;
   }
+  .border-t-4 {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 4px;
+  }
   .border-b {
     border-bottom-style: var(--tw-border-style);
     border-bottom-width: 1px;
@@ -487,6 +491,9 @@
     @supports (color: color-mix(in lab, red, red)) {
       border-color: color-mix(in oklab, var(--color-teal-400) 40%, transparent);
     }
+  }
+  .border-t-teal-700 {
+    border-top-color: var(--color-teal-700);
   }
   .bg-slate-50 {
     background-color: var(--color-slate-50);
