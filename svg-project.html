@@ -65,45 +65,50 @@
     </nav>
 
     <!-- Contact popover -->
-    <article id="contact-popover" popover="auto">
-      <div class="contact-card">
-        <button
-          type="button"
-          class="close-btn"
-          popovertarget="contact-popover"
-          popovertargetaction="hide"
-          aria-label="Close contact information"
-        >
-          &times;
-        </button>
+    <article
+      id="contact-popover"
+      popover="auto"
+      aria-labelledby="contact-title"
+      class="fixed inset-0 m-auto w-11/12 max-w-md rounded-3xl border border-slate-200 bg-white p-8 text-slate-900 shadow-2xl backdrop:bg-slate-950/70"
+    >
+      <button
+        type="button"
+        class="absolute right-4 top-4 rounded-full bg-slate-100 px-3 py-1 text-2xl hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-teal-700"
+        popovertarget="contact-popover"
+        popovertargetaction="hide"
+        aria-label="Close contact information"
+      >
+        &times;
+      </button>
 
+      <div class="text-center">
         <img
           src="images/Rahul1.jpg"
           alt="Portrait of Rahul Kumar"
-          class="contact-photo"
+          class="mx-auto mb-5 size-24 rounded-full object-cover ring-4 ring-teal-100"
         />
 
-        <div class="contact-info">
-          <h2>Rahul Kumar</h2>
+        <h2 id="contact-title" class="text-2xl font-extrabold">
+          Let's connect
+        </h2>
 
-          <p class="contact-bio">
-            I am a Communication Design student at North Island College with a
-            passion for web development, UI/UX design, and creative digital
-            experiences.
-          </p>
+        <p class="mt-2 font-semibold text-teal-700">Rahul Kumar</p>
 
-          <p>
-            <strong>Email:</strong>
-            <a href="mailto:rahul.design@example.com">
-              rahul.design@example.com
-            </a>
-          </p>
+        <p class="my-5 leading-relaxed text-slate-600">
+          Interested in design, web development, or creative collaboration?
+          Feel free to get in touch.
+        </p>
 
-          <p>
-            <strong>Phone:</strong>
-            <a href="tel:+12505550123">(250) 555-0123</a>
-          </p>
-        </div>
+        <a
+          href="mailto:rjaat7513@gmail.com"
+          class="block break-all rounded-xl bg-teal-700 px-5 py-3 font-semibold text-white transition hover:bg-teal-800"
+        >
+          rjaat7513@gmail.com
+        </a>
+
+        <p class="mt-5 text-sm text-slate-500">
+          Courtenay, British Columbia, Canada
+        </p>
       </div>
     </article>
 
