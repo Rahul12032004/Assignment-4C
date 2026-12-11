@@ -155,51 +155,103 @@
         Featured Projects
       </h2>
 
-      <div class="projects-grid">
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         <!-- Project 1 -->
-        <section class="project-card">
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-lg">
           <img
             src="images/project-decoded-youtube-500px.png"
             srcset="images/project-decoded-youtube-1000px.png 2x"
             alt="Web development project"
+            class="aspect-video w-full object-cover"
           />
-          <h3>Web Development Portfolio</h3>
-          <p>
-            A web development project focused on HTML and CSS. I used this
-            project to practice creating a clean layout, organizing content, and
-            building a simple responsive website.
-          </p>
-        </section>
+
+          <div class="flex flex-1 flex-col p-6">
+            <p class="mb-4 text-xs font-bold uppercase tracking-widest text-teal-700">
+              01 / Web Development
+            </p>
+
+            <h3 class="mb-3 text-xl font-extrabold">
+              Web Development Portfolio
+            </h3>
+
+            <p class="leading-relaxed text-slate-600">
+              A web development project focused on HTML and CSS. I used this
+              project to practice creating a clean layout, organizing content,
+              and building a simple responsive website.
+            </p>
+
+            <ul class="mt-auto flex flex-wrap gap-2 pt-6 text-xs font-semibold">
+              <li class="rounded-full bg-slate-100 px-3 py-2">HTML</li>
+              <li class="rounded-full bg-slate-100 px-3 py-2">CSS</li>
+              <li class="rounded-full bg-slate-100 px-3 py-2">Responsive</li>
+            </ul>
+          </div>
+        </article>
 
         <!-- SVG Animation Project -->
-        <section class="project-card">
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-lg">
           <img
             src="images/svg-animation-preview.png"
             alt="Screenshot of an SVG illustration showing a person beside a compass"
+            class="aspect-video w-full bg-slate-100 object-contain"
           />
-          <h3>SVG Animation Project</h3>
-          <p>
-            An original SVG illustration created in Adobe Illustrator and
-            animated using SVG and CSS. The project explores movement through a
-            swinging compass, subtle character motion, and pulsing circular
-            elements.
-          </p>
-          <a href="svg-project.html">View SVG Animation</a>
-        </section>
+
+          <div class="flex flex-1 flex-col p-6">
+            <p class="mb-4 text-xs font-bold uppercase tracking-widest text-teal-700">
+              02 / Creative Animation
+            </p>
+
+            <h3 class="mb-3 text-xl font-extrabold">
+              SVG Animation Project
+            </h3>
+
+            <p class="leading-relaxed text-slate-600">
+              An original SVG illustration created in Adobe Illustrator and
+              animated using SVG and CSS. The project explores movement through
+              a swinging compass, subtle character motion, and pulsing circular
+              elements.
+            </p>
+
+            <a
+              href="svg-project.html"
+              class="mt-auto self-start pt-6 font-bold text-teal-700 hover:underline focus-visible:outline-2 focus-visible:outline-teal-700"
+            >
+              View SVG Animation &rarr;
+            </a>
+          </div>
+        </article>
 
         <!-- Project 3 -->
-        <section class="project-card">
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-lg">
           <img
             src="images/project-troy-podcast-500px.png"
             alt="Podcast website project"
+            class="aspect-video w-full object-cover"
+            loading="lazy"
           />
-          <h3>Podcast Website Design</h3>
-          <p>
-            A website design project focused on presenting information in a
-            clear and organized way. This project helped me practice page
-            structure, images, links, and responsive web design.
-          </p>
-        </section>
+
+          <div class="flex flex-1 flex-col p-6">
+            <p class="mb-4 text-xs font-bold uppercase tracking-widest text-teal-700">
+              03 / Digital Design
+            </p>
+
+            <h3 class="mb-3 text-xl font-extrabold">
+              Podcast Website Design
+            </h3>
+
+            <p class="leading-relaxed text-slate-600">
+              A website design project focused on presenting information in a
+              clear and organized way. This project helped me practice page
+              structure, images, links, and responsive web design.
+            </p>
+
+            <ul class="mt-auto flex flex-wrap gap-2 pt-6 text-xs font-semibold">
+              <li class="rounded-full bg-slate-100 px-3 py-2">Web Design</li>
+              <li class="rounded-full bg-slate-100 px-3 py-2">Layout</li>
+              <li class="rounded-full bg-slate-100 px-3 py-2">UI/UX</li>
+            </ul>
+          </div>
+        </article>
 
         <!-- Project 4 -->
         <section class="project-card">
